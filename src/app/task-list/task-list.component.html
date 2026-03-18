@@ -1,0 +1,22 @@
+<div class="list-container">
+
+  <h2>Lista de tareas</h2>
+
+  <div *ngFor="let task of tasks" class="task-item">
+
+    <div class="task-info">
+      <strong>{{task.title}}</strong>
+      <span class="task-priority">{{task.priority}}</span>
+    </div>
+
+    <button class="delete-btn" (click)="remove(task.id)">
+      X
+    </button>
+
+  </div>
+
+  <div *ngIf="tasks.length === 0" class="empty">
+    No hay tareas
+  </div>
+
+</div>

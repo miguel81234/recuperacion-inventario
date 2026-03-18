@@ -1,0 +1,15 @@
+<div class="form-container">
+
+  <h2>Agregar tarea</h2>
+
+  <input [(ngModel)]="title" placeholder="Escribe una tarea">
+
+  <select [(ngModel)]="priority">
+    <option>Alta</option>
+    <option>Media</option>
+    <option>Baja</option>
+  </select>
+
+  <button (click)="addTask()">Agregar</button>
+
+</div>
